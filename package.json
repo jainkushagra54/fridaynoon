@@ -13,6 +13,10 @@
   "scripts": {
     "test": "node --test"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jainkushagra54/fridaynoon.git"
+  },
   "dependencies": {
     "commander": "^15.1.0"
   },
